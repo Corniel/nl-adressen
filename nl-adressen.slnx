@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path=".net.csproj" />
+  <Project Path="Benchmark/Benchmark.csproj" />
+  <Project Path="Specs/Specs.csproj" />
+  <Project Path="Nederland.Adressen/Nederland.Adressen.csproj" />
+</Solution>

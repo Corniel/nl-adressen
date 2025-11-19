@@ -1,0 +1,28 @@
+<Project>
+
+  <PropertyGroup>
+    <EnableNETAnalyzers>true</EnableNETAnalyzers>
+    <NuGetAudit>true</NuGetAudit>
+    <NuGetAuditMode>all</NuGetAuditMode>
+    <NuGetAuditLevel>low</NuGetAuditLevel>
+    <IsPublishable>false</IsPublishable>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <PropertyGroup Label="Compiler options">
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>14.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <OutputType>library</OutputType>
+  </PropertyGroup>
+
+  <PropertyGroup Label="Ownership">
+    <Authors>TJIP B.V.</Authors>
+    <Company>TJIP B.V.</Company>
+    <Product>TJIP core</Product>
+    <ProductName>TJIP core</ProductName>
+    <Copyright>Copyright © TJIP B.V. 2022-current, all rights reserved</Copyright>
+    <PackageLicenseFile>LICENSE.md</PackageLicenseFile>
+  </PropertyGroup>
+
+</Project>

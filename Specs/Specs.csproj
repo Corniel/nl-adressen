@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <IsTestProject>true</IsTestProject>
@@ -10,6 +10,7 @@
 
   <ItemGroup>
     <ProjectReference Include="../Nederland.Adressen/Nederland.Adressen.csproj" />
+    <ProjectReference Include="../Nederland.Adressen.Bag/Nederland.Adressen.Bag.csproj" />
   </ItemGroup>
 
   <ItemGroup>

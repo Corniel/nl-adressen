@@ -69,8 +69,13 @@ public sealed class Adressen
         {
             if (nl is null)
             {
-                using var data_bin = typeof(Adressen).Assembly.GetManifestResourceStream("Nederland.Adressen.data.bin") ?? Stream.Null;
+#if NET9_0_OR_GREATER
+                using var data_bin = typeof(Adressen).Assembly.GetManifestResourceStream("Nederland.Adressen.data.br") ?? Stream.Null;
                 using var reader = AdressenReader.FromBrotli(data_bin);
+#else
+                using var data_bin = typeof(Adressen).Assembly.GetManifestResourceStream("Nederland.Adressen.data.zip") ?? Stream.Null;
+                using var reader = AdressenReader.FromGZip(data_bin);
+#endif
                 nl = reader.ReadAdressen();
                 nl.Init();
             }

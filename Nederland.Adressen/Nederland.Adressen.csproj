@@ -1,11 +1,11 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
   </PropertyGroup>
   
   <ItemGroup>
-    <EmbeddedResource Include="data.bin" />
+    <EmbeddedResource Include="data.br" />
   </ItemGroup>
 
   <ItemGroup>

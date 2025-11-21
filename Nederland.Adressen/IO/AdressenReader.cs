@@ -47,6 +47,10 @@ public sealed class AdressenReader(Stream stream) : StreamReader(stream)
     private static readonly char[] Splitters = [':', ','];
 
     [Impure]
+    public static AdressenReader FromGZip(Stream stream)
+        => new(new GZipStream(stream, CompressionMode.Decompress));
+
+    [Impure]
     public static AdressenReader FromBrotli(Stream stream)
-        => new(new BrotliStream(stream, CompressionMode.Decompress));
+       => new(new BrotliStream(stream, CompressionMode.Decompress));
 }

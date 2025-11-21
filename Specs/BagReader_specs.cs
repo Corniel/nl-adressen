@@ -1,4 +1,5 @@
-﻿using Nederland.Adressen.Bag.IO;
+using System.IO;
+using Nederland.Adressen.Bag.IO;
 
 namespace Specs.BagReader_specs;
 
@@ -7,7 +8,7 @@ public class Reads
 	[Test]
 	public void BAG_archief()
 	{
-		using var stream = new FileStream(@"C:\code\nl-bag\lvbag-extract-nl.zip", FileMode.Open, FileAccess.Read);
+		using var stream = new FileStream("../../../Data/lvbag-extract-nl.zip", FileMode.Open, FileAccess.Read);
 		using var reader = new BagReader(stream);
 
 		//var plaatsen = reader.ReadWPL().SelectMany(w => w.Plaatsen()).ToList();

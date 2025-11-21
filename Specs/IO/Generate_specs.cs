@@ -33,9 +33,13 @@ public class Data
             _ = code.Adres(record.Huisnummer.Trim());
         }
 
-        using var data_bin = new FileStream("../../../../Nederland.Adressen/data.bin", FileMode.Create, FileAccess.Write);
-        using var writer = AdressenWriter.ToBrotli(data_bin);
-        writer.Write(adressen);
+        using var data_br = new FileStream("../../../../Nederland.Adressen/data.br", FileMode.Create, FileAccess.Write);
+        using var br_writer = AdressenWriter.ToBrotli(data_br);
+        br_writer.Write(adressen);
+
+        //using var data_zip = new FileStream("../../../../Nederland.Adressen/data.zip", FileMode.Create, FileAccess.Write);
+        //using var zip_writer = AdressenWriter.ToGzip(data_zip);
+        //zip_writer.Write(adressen);
 
         static string Plaatsnaam(string plaats)
         {

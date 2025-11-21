@@ -88,4 +88,8 @@ public sealed class AdressenWriter(Stream stream) : StreamWriter(stream)
     [Impure]
     public static AdressenWriter ToBrotli(Stream stream)
         => new(new BrotliStream(stream, new BrotliCompressionOptions { Quality = 11 }));
+
+    [Impure]
+    public static AdressenWriter ToGZip(Stream stream)
+        => new(new GZipStream(stream, new ZLibCompressionOptions { CompressionLevel = 9 }));
 }

@@ -13,7 +13,7 @@ public class Loading
     public Loading()
     {
         Stream = typeof(Adressen).Assembly.GetManifestResourceStream("Nederland.Adressen.data.bin") ?? Stream.Null;
-        Reader = AdressenReader.FromGZip(Stream);
+        Reader = AdressenReader.FromBrotli(Stream);
     }
 
     [Benchmark]

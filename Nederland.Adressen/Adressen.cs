@@ -70,7 +70,7 @@ public sealed class Adressen
             if (nl is null)
             {
                 using var data_bin = typeof(Adressen).Assembly.GetManifestResourceStream("Nederland.Adressen.data.bin") ?? Stream.Null;
-                using var reader = AdressenReader.FromGZip(data_bin);
+                using var reader = AdressenReader.FromBrotli(data_bin);
                 nl = reader.ReadAdressen();
                 nl.Init();
             }

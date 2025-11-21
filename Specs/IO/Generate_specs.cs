@@ -34,7 +34,7 @@ public class Data
         }
 
         using var data_bin = new FileStream("../../../../Nederland.Adressen/data.bin", FileMode.Create, FileAccess.Write);
-        using var writer = AdressenWriter.ToGZip(data_bin);
+        using var writer = AdressenWriter.ToBrotli(data_bin);
         writer.Write(adressen);
 
         static string Plaatsnaam(string plaats)
